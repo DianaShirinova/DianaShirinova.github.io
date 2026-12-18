@@ -138,3 +138,10 @@ footer{background:#f6f1ea;border-top:1px solid var(--border);padding:4rem 3rem 2
 .nav-cart,#cart-toggle,#cart-drawer,#cart-backdrop,.cart-badge{display:none !important}
 
 .work-desc{display:block;margin-top:.5rem;font-family:var(--sans,inherit);font-size:.9rem;font-weight:300;letter-spacing:0;text-transform:none;line-height:1.55;color:#6b6258;max-width:34rem}
+#lightbox-buy{display:none !important}
+
+/* keep the top menu visible while viewing a painting */
+nav[aria-label="Primary"]{z-index:600 !important}
+#lightbox{top:var(--navh,88px) !important}
+#lightbox-img{max-height:calc(100vh - var(--navh,88px) - 3rem) !important}
+#lightbox-close{top:.8rem}
