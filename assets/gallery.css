@@ -1,0 +1,140 @@
+/* ── LIGHT GALLERY (editorial) — Diana Shirinova ──────────────────────────
+   Warm white walls, full-bleed photography, thin spaced serif menu, large
+   unframed images, quiet captions. Overrides site.css; no heavy effects. */
+:root{
+  --bg:#f6f1ea !important;--surface:#efe8de !important;
+  --border:rgba(30,26,22,.16);
+  --cream:#1e1a16;--muted:#6b6258;
+  --gold:#1e1a16;--rose:#a5623a;--sage:#5b7a5c;
+  --on-accent:#fff;--shadow:rgba(30,26,22,.12);--veil:rgba(246,241,234,.92);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Lato",system-ui,sans-serif;
+}
+body{background:#f6f1ea !important;color:#1e1a16;font-weight:300;-webkit-font-smoothing:antialiased}
+#sunGlow{display:none !important}
+
+/* Menu */
+nav[aria-label="Primary"]{background:rgba(246,241,234,.96);border-bottom:none;padding:1.5rem 3rem;backdrop-filter:none;-webkit-backdrop-filter:none}
+body.scrolled nav[aria-label="Primary"]{background:rgba(246,241,234,.94)}
+.nav-logo{font-family:var(--sans);font-weight:400;font-style:normal;font-size:1.35rem;letter-spacing:.06em;text-transform:uppercase;color:#1e1a16}
+.nav-links{gap:2.4rem}
+.nav-links a{font-family:var(--serif);font-size:.95rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#1e1a16}
+.nav-links a:hover{color:#a5623a}
+.nav-links .nav-buy{border:1px solid #1e1a16;padding:.35rem 1rem}
+.nav-links .nav-buy:hover{background:#1e1a16;color:#fff}
+.nav-cart,.nav-burger{border-color:transparent}
+#mobile-menu{background:#f6f1ea}
+#mobile-menu a{font-family:var(--serif);letter-spacing:.2em;text-transform:uppercase}
+
+/* Hero: the gallery photograph, full bleed, no text on it */
+.hero{min-height:100vh;min-height:100svh;padding:0;display:block;margin-top:0;background:url(../images/hero-gallery.jpg) center 35%/cover no-repeat #e9e0d4}
+.hero::before{display:none}
+
+/* Intro: quote left, studio photo right */
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;max-width:1400px;margin:0 auto;padding:9rem 3rem}
+.intro-text{padding:0 2rem}
+.quote{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,2.8vw,2.6rem);line-height:1.3;letter-spacing:.03em;margin-bottom:2.4rem;max-width:20ch}
+.intro-photo{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;object-position:center 30%}
+
+/* Buttons: thin outline */
+.btn-line{font-family:var(--serif);font-size:.9rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;padding:1rem 2.2rem;border:1px solid #1e1a16;border-radius:0;background:transparent;color:#1e1a16;transition:background .35s,color .35s}
+.btn-line:hover{background:#1e1a16;color:#f6f1ea}
+.btn-line--rose{background:transparent;color:#1e1a16}
+
+/* Selected works: wide rows, two big photos and a caption line */
+#works{max-width:1400px;margin:0 auto;padding:4rem 3rem 7rem}
+.works-title{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.5vw,4rem);text-align:center;margin-bottom:4rem;letter-spacing:.02em}
+.works-title em{font-style:italic}
+.row{margin-bottom:5rem;transition:opacity 1s ease,transform 1s ease}
+.row-imgs{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.row--single .row-imgs{grid-template-columns:1fr}
+.row-img{display:block;padding:0;border:none;background:#e6ddd0;cursor:pointer;overflow:hidden;aspect-ratio:1/1.02}
+.row-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s ease}
+.row-img:hover img{transform:scale(1.03)}
+.row-cap{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;align-items:start;padding-top:1rem}
+.cap-title{font-family:var(--serif);font-weight:700;font-size:1.05rem;letter-spacing:.08em;margin-bottom:.15rem}
+.cap-sub{font-family:var(--serif);font-size:.95rem;letter-spacing:.08em;color:#4a423a}
+.row-cap .btn-line{justify-self:end;font-size:.8rem;padding:.9rem 4rem}
+.works-more{text-align:center;margin-top:3rem}
+.visit{text-align:center;padding:6rem 2rem 8rem;border-top:1px solid var(--border);max-width:1400px;margin:0 auto}
+.visit .quote{margin:0 auto 2.4rem;max-width:26ch}
+.js-reveal .row:not(.in){opacity:0;transform:translateY(24px)}
+
+/* Other pages: Originals / About / Contact */
+.section-eyebrow{font-family:var(--serif);font-size:.85rem;letter-spacing:.3em;color:#6b6258;font-weight:600}
+.section-title{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.5vw,4rem);line-height:1.08;margin-bottom:3rem}
+.section-title em{font-style:italic;color:#1e1a16}
+#gallery{max-width:1400px}
+.gallery-grid{gap:.5rem}
+.gallery-card{background:#e6ddd0;padding:0;border:none;box-shadow:none;transition:opacity 1s,transform 1s}
+.gallery-card:hover{transform:none;box-shadow:none}
+.gallery-card:hover img{transform:scale(1.03);filter:none}
+.card-title{font-family:var(--serif);font-style:normal;font-weight:600;font-size:1.15rem;color:#1e1a16}
+#process,#about{background:#efe8de;border-top:none}
+.process-photo,.about-photo{border:none;box-shadow:none;padding:0;background:none}
+.pill{border-radius:0;background:rgba(255,255,255,.9);letter-spacing:.2em}
+.pill--sold,.pill--available,.pill--private{color:#1e1a16;border-color:rgba(30,26,22,.35)}
+.form-field input,.form-field textarea{background:#fff}
+#lightbox{background:rgba(246,241,234,.98)}
+#lightbox-title{font-family:var(--serif);font-weight:500;font-size:2rem}
+#lightbox-panel,#cart-drawer{background:#f6f1ea}
+.cart-badge,.announce{background:#1e1a16}
+
+/* Footer */
+footer{background:#f6f1ea;border-top:1px solid var(--border);padding:4rem 3rem 2.4rem;color:#6b6258}
+.footer-brand{font-family:var(--sans);font-style:normal;font-weight:400;font-size:1.2rem;letter-spacing:.06em;text-transform:uppercase;color:#1e1a16}
+.footer-nav a{font-family:var(--serif);color:#1e1a16;letter-spacing:.22em;font-size:.85rem;font-weight:600;text-transform:uppercase}
+.footer-nav a:hover{color:#a5623a}
+
+@media(max-width:900px){
+  nav[aria-label="Primary"]{padding:1rem 1.3rem;background:rgba(246,241,234,.92)}
+  .nav-logo{font-size:1.05rem}
+  .hero{min-height:56vh;background-position:40% 40%;background-image:url(../images/hero-gallery-m.jpg);background-size:cover}
+  .intro{grid-template-columns:1fr;gap:2.5rem;padding:4.5rem 1.4rem}
+  .intro-text{padding:0}
+  #works{padding:2rem 1.2rem 4rem}
+  .row-imgs{grid-template-columns:1fr}
+  .row-cap{grid-template-columns:1fr;gap:1rem}
+  .row-cap .btn-line{justify-self:start;padding:.9rem 2.2rem}
+  .row{margin-bottom:3.5rem}
+  footer{padding:3rem 1.3rem 2rem}
+}
+@media(prefers-reduced-motion:reduce){.js-reveal .row:not(.in){opacity:1;transform:none}}
+
+/* No Sold / Available labels anywhere */
+.pill,.feat-status,.cap-sub{display:none !important}
+
+/* ── Original Artwork curtain (drop-down panel under the menu) ── */
+#art-drawer{position:fixed;left:0;right:0;top:88px;z-index:190;background:rgba(246,241,234,.98);border-bottom:1px solid var(--border);
+  transform:translateY(-12px);opacity:0;visibility:hidden;pointer-events:none;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s,visibility 0s .45s}
+#art-drawer.open{transform:none;opacity:1;visibility:visible;pointer-events:auto;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s}
+.art-drawer-inner{max-width:1100px;margin:0 auto;padding:2.6rem 3rem 3rem;display:flex;justify-content:center;gap:4.5rem;flex-wrap:wrap}
+.art-drawer-inner a{font-family:var(--serif);font-size:1.7rem;font-weight:400;letter-spacing:.04em;color:#1e1a16;text-decoration:none;position:relative;padding-bottom:6px}
+.art-drawer-inner a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:#a5623a;transition:right .4s ease}
+.art-drawer-inner a:hover::after,.art-drawer-inner a:focus-visible::after{right:0}
+.art-drawer-inner a:hover{color:#a5623a}
+.art-drawer-inner .art-drawer-all{font-size:.9rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;align-self:center;color:#6b6258}
+#mobile-menu .mm-sub{padding-left:1.1rem;font-size:.9em;opacity:.85}
+@media(max-width:900px){#art-drawer{display:none}}
+
+/* ── Original Artwork page: sections, big works, room photo on hover ── */
+.art-sections{max-width:1500px;margin:0 auto;padding:0 3rem}
+.art-section{padding:4.5rem 0 3rem;scroll-margin-top:100px}
+.art-section-title{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,3.6vw,3.2rem);letter-spacing:.02em;margin-bottom:2.2rem;padding-bottom:1.1rem;border-bottom:1px solid var(--border)}
+.art-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:3.5rem 1.2rem}
+.work{margin:0}
+.work-img{position:relative;display:block;width:100%;padding:0;border:none;background:#e6ddd0;cursor:pointer;overflow:hidden}
+.work-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.work-room{opacity:0;transition:opacity .9s ease}
+.work-img:hover .work-room,.work-img:focus-visible .work-room{opacity:1}
+.work figcaption{font-family:var(--serif);font-weight:600;font-size:1.1rem;letter-spacing:.1em;padding-top:.9rem;color:#1e1a16}
+@media(max-width:900px){.art-sections{padding:0 1.1rem}.art-grid{grid-template-columns:1fr;gap:2.4rem}.art-section{padding:3rem 0 1.5rem}}
+.row-img{text-decoration:none}
+.row-img{aspect-ratio:1/1.1}
+.row-cap .btn-line{text-decoration:none;display:inline-block;text-align:center}
+.cap-title{font-size:1.25rem}
+
+/* No cart: purchases happen in the shop (Buy link in the menu) */
+.nav-cart,#cart-toggle,#cart-drawer,#cart-backdrop,.cart-badge{display:none !important}
+
+.work-desc{display:block;margin-top:.5rem;font-family:var(--sans,inherit);font-size:.9rem;font-weight:300;letter-spacing:0;text-transform:none;line-height:1.55;color:#6b6258;max-width:34rem}
