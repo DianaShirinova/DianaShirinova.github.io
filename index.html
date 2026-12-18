@@ -7,7 +7,7 @@
 <meta name="description" content="Diana Shirinova is a contemporary artist in Honolulu, Hawaii. Original acrylic paintings of Hawaiian light, ocean and tropical flowers — palettes mixed entirely by hand. Selected works available as Fine Art Prints.">
 <meta name="author" content="Diana Shirinova">
 <link rel="canonical" href="https://dianashirinova.com/">
-<meta name="theme-color" content="#fae8f0">
+<meta name="theme-color" content="#f6f1ea">
 <meta name="p:domain_verify" content="3ba7b110c1aaa63d699c8e35913f19d3"/>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23fae8f0'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-style='italic' font-size='60' fill='%23a83c60' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
 
@@ -40,8 +40,10 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lato:wght@300;400;700&display=swap">
 <link rel="stylesheet" href="assets/site.css?v=8">
+<link rel="stylesheet" href="assets/gallery.css?v=5">
+<link rel="stylesheet" href="assets/gallery.css?v=1">
 </head>
 <body>
 <div id="sunGlow" aria-hidden="true"></div>
@@ -49,10 +51,10 @@
 <nav aria-label="Primary">
   <a class="nav-logo" href="index.html" style="text-decoration:none">Diana Shirinova</a>
   <ul class="nav-links">
-    <li><a href="prints.html">Fine Art Prints</a></li>
     <li><a href="originals.html">Original Artwork</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li><a class="nav-buy" href="https://dianashirinova.art" target="_blank" rel="noopener">Buy</a></li>
   </ul>
   <div class="nav-actions">
     <button id="mobile-menu-toggle" class="nav-burger" type="button" aria-label="Open menu">
@@ -79,48 +81,32 @@
 <nav id="mobile-menu" aria-label="Mobile">
   <button id="mobile-menu-close" aria-label="Close menu">&times;</button>
   <a href="originals.html">Original Artwork</a>
-  <a href="prints.html">Fine Art Prints</a>
   <a href="about.html">About</a>
   <a href="contact.html">Contact</a>
+  <a href="https://dianashirinova.art" target="_blank" rel="noopener">Buy</a>
   <a href="https://www.instagram.com/DianaShirinova_art" target="_blank" rel="noopener">Instagram</a>
 </nav>
 <main>
-<section class="hero">
-  <p class="hero-tag">Honolulu, Hawaii</p>
-  <h1 class="hero-title">Diana <em>Shirinova</em></h1>
-  <p class="hero-types">Original Acrylic Paintings<br>Fine Art Prints</p>
-  <div class="hero-rule"></div>
-  <p class="hero-sub">Created in Honolulu, Hawaii. Inspired by the changing light of the Pacific, tropical flowers and the quiet atmosphere of island life. Every painting begins with a hand-mixed palette.</p>
-  <div class="hero-actions">
-    <a href="#featured" class="btn-line">Explore Collection</a>
-    <a href="prints.html" class="btn-line btn-line--rose">Collect Prints</a>
+<section class="hero" aria-label="Diana Shirinova"></section>
+
+<section class="intro">
+  <div class="intro-text">
+    <p class="quote">&ldquo;Light, colour and the quiet atmosphere of island life.&rdquo;</p>
+    <a href="originals.html" class="btn-line">Explore the Work</a>
   </div>
-  <div class="hero-floats" id="heroFloats"></div>
+  <img class="intro-photo" src="images/studio/studio.jpg" alt="Diana Shirinova with her paintings in the studio" loading="lazy">
 </section>
 
-<section id="featured">
-  <p class="section-eyebrow">Featured Collection</p>
-  <h2 class="section-title">Selected <em>Works</em></h2>
-  <div class="featured-grid" id="featuredGrid"></div>
-  <div class="contact-grid" style="margin-top:3.5rem">
-    <a href="prints.html" class="btn-line btn-line--rose">Browse Fine Art Prints &rarr;</a>
-    <a href="originals.html" class="btn-line">Browse Original Artwork &rarr;</a>
-  </div>
+<section id="works">
+  <h2 class="works-title">New <em>Works</em></h2>
+  <div id="rows"></div>
+  <div class="works-more"><a href="originals.html" class="btn-line">All Original Artwork</a></div>
 </section>
 
-<section id="process">
-  <div class="process-inner">
-    <div class="process-text">
-      <p class="section-eyebrow">The Process</p>
-      <h2 class="section-title" style="margin-bottom:0">It begins with <em>colour</em></h2>
-      <div class="process-rule"></div>
-      <p>Diana rarely paints with colour straight from the tube. Each work begins at the palette, where pigments are mixed by hand until the right harmony appears for that painting.</p>
-      <p>This is where the character of a piece is set. Small shifts between one tone and the next carry the light and atmosphere of the islands into the finished work.</p>
-    </div>
-    <img id="processPhoto" class="process-photo" alt="A hand-mixed palette in the studio" loading="lazy">
-  </div>
+<section class="visit">
+  <p class="quote">Every painting begins at the palette, with colour mixed by hand.</p>
+  <a href="contact.html" class="btn-line">Get in Touch</a>
 </section>
-
 </main>
 <footer>
   <div class="footer-top">
@@ -128,8 +114,7 @@
       <div class="footer-brand">Diana Shirinova</div>
     </div>
     <nav class="footer-nav" aria-label="Footer">
-      <a href="prints.html">Fine Art Prints</a>
-      <a href="originals.html">Original Artwork</a>
+          <a href="originals.html">Original Artwork</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
       <a href="https://www.instagram.com/DianaShirinova_art" target="_blank" rel="noopener">Instagram</a>
@@ -157,6 +142,10 @@
   </aside>
 </div>
 <script src="assets/site.js?v=13" defer></script>
-<script>document.addEventListener('DOMContentLoaded', function(){ initPaintings(function(){ buildFeatured(); buildHeroFloats(); initProcessPhoto(); }); });</script>
+<script src="assets/sections.js?v=1" defer></script>
+<script src="assets/menu.js?v=1" defer></script>
+<script src="assets/rows.js?v=1" defer></script>
+<script src="assets/reveal.js?v=1" defer></script>
+<script>document.addEventListener('DOMContentLoaded', function(){ initPaintings(function(){ buildRows(); }); });</script>
 </body>
 </html>
