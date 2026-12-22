@@ -1,0 +1,20 @@
+.privacy-links,.privacy-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem}
+.privacy-links{justify-content:center;margin:1.5rem auto;font:14px/1.5 var(--sans)}
+.privacy-links button,.privacy-actions button{cursor:pointer;font:inherit;background:none;color:var(--rose);border:0;text-decoration:underline;padding:.5rem}
+.privacy-links a,#privacy-banner a,#privacy-panel a,#privacy-policy a{color:var(--rose);text-decoration:underline}
+#privacy-banner,#privacy-panel{
+  position:fixed;inset:auto 0 1rem;margin:auto;width:min(44rem,94vw);
+  padding:clamp(1rem,3vw,1.6rem);max-height:75dvh;overflow:auto;
+  border:1px solid var(--border);border-radius:14px;background:#fff9fb;
+  color:var(--cream);box-shadow:0 6px 40px var(--shadow);font:16px/1.45 var(--sans);z-index:10000
+}
+#privacy-panel{inset:0;max-height:90dvh;width:min(34rem,94vw)}
+#privacy-panel::backdrop{background:#30132266}
+#privacy-panel input{width:1.1rem;height:1.1rem;vertical-align:middle;accent-color:var(--rose)}
+#privacy-panel label{font-weight:bold;cursor:pointer}
+#privacy-panel h2,#privacy-banner h2{font:normal 1.6rem/1.15 var(--serif)}
+#privacy-panel p,#privacy-banner p,#privacy-policy p{margin:.8rem 0 1rem}
+.privacy-actions button{min-height:44px;flex:auto}
+.privacy-actions [data-choice],.privacy-actions [data-save]{background:var(--rose);color:white;text-decoration:none;border-radius:6px;padding:.6rem .9rem}
+#privacy-policy{max-width:42rem;margin:5vh auto;padding:1.5rem;line-height:1.6}
+#privacy-policy h1,#privacy-policy h2{font-family:var(--serif);margin-top:1rem}
