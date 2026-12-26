@@ -27,7 +27,7 @@ body.scrolled nav[aria-label="Primary"]{background:rgba(246,241,234,.94)}
 #mobile-menu a{font-family:var(--serif);letter-spacing:.2em;text-transform:uppercase}
 
 /* Hero: the gallery photograph, full bleed, no text on it */
-.hero{min-height:100vh;min-height:100svh;padding:0;display:block;margin-top:0;background:url(../images/hero-gallery.jpg) center 35%/cover no-repeat #e9e0d4}
+.hero{min-height:100vh;min-height:100svh;padding:0;display:block;margin-top:0;background:url(../images/hero-gallery.jpg?v=2) center 35%/cover no-repeat #e9e0d4}
 .hero::before{display:none}
 
 /* Intro: quote left, studio photo right */
@@ -89,7 +89,7 @@ footer{background:#f6f1ea;border-top:1px solid var(--border);padding:4rem 3rem 2
 @media(max-width:900px){
   nav[aria-label="Primary"]{padding:1rem 1.3rem;background:rgba(246,241,234,.92)}
   .nav-logo{font-size:1.05rem}
-  .hero{min-height:56vh;background-position:40% 40%;background-image:url(../images/hero-gallery-m.jpg);background-size:cover}
+  .hero{min-height:56vh;background-position:40% 40%;background-image:url(../images/hero-gallery-m.jpg?v=2);background-size:cover}
   .intro{grid-template-columns:1fr;gap:2.5rem;padding:4.5rem 1.4rem}
   .intro-text{padding:0}
   #works{padding:2rem 1.2rem 4rem}
