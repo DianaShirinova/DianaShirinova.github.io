@@ -154,3 +154,15 @@ nav[aria-label="Primary"]{z-index:600 !important}
 .footer-social-links a:hover,.footer-social-links a:focus-visible{background:#a5623a;border-color:#a5623a}
 .footer-social-links svg{width:1.6rem;height:1.6rem;fill:currentColor;flex:none}
 @media(max-width:700px){.footer-social-links a{flex:1 1 100%}}
+
+/* Footer: local galleries */
+.footer-galleries{width:100%;text-align:center;padding:0 0 3rem;margin-bottom:1.2rem;border-bottom:1px solid var(--border);font-family:var(--sans);font-size:1rem;line-height:1.75;letter-spacing:0;color:#5c534a}
+.footer-galleries h2{font-family:var(--serif);font-weight:400;font-size:2.2rem;line-height:1.2;letter-spacing:0;color:#1e1a16;margin:0 0 .7rem}
+.footer-galleries p{margin:0}
+.footer-galleries-list{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;max-width:52rem;margin:1.9rem auto 0}
+.footer-galleries-list span,.footer-galleries-list a{display:table;margin:0 auto}
+.footer-galleries-list a{color:#a5623a;text-underline-offset:.2em}
+.footer-galleries-list a:hover{color:#1e1a16}
+.footer-galleries-list .gallery-name{font-size:1.15rem;font-weight:500;color:#1e1a16}
+.footer-galleries-list .gallery-name:hover{color:#a5623a}
+@media(max-width:700px){.footer-galleries-list{grid-template-columns:1fr}}
