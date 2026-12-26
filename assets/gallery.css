@@ -166,3 +166,8 @@ nav[aria-label="Primary"]{z-index:600 !important}
 .footer-galleries-list .gallery-name{font-size:1.15rem;font-weight:500;color:#1e1a16}
 .footer-galleries-list .gallery-name:hover{color:#a5623a}
 @media(max-width:700px){.footer-galleries-list{grid-template-columns:1fr}}
+
+/* Menu with Fine Art Prints: keep every item on one line */
+.nav-logo,.nav-links a{white-space:nowrap}
+@media(max-width:1240px){.nav-links{gap:1.5rem}.nav-links a{font-size:.85rem;letter-spacing:.13em}}
+@media(max-width:960px){.nav-links{display:none}.nav-burger{display:flex}}
