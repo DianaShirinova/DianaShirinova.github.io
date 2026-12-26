@@ -145,3 +145,12 @@ nav[aria-label="Primary"]{z-index:600 !important}
 #lightbox{top:var(--navh,88px) !important}
 #lightbox-img{max-height:calc(100vh - var(--navh,88px) - 3rem) !important}
 #lightbox-close{top:.8rem}
+
+/* Footer: large social buttons */
+.footer-social{width:100%;text-align:center;padding:0 0 3rem;margin-bottom:1.2rem;border-bottom:1px solid var(--border)}
+.footer-social h2{font-family:var(--serif);font-weight:400;font-size:2.2rem;line-height:1.2;letter-spacing:0;color:#1e1a16;margin:0 0 1.6rem}
+.footer-social-links{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}
+.footer-social-links a{display:inline-flex;align-items:center;justify-content:center;gap:.8rem;flex:0 1 15rem;min-height:3.8rem;padding:0 1.5rem;background:#1e1a16;border:1px solid #1e1a16;color:#f6f1ea;font-family:var(--sans);font-size:1.1rem;letter-spacing:.03em;text-decoration:none;transition:background .3s,border-color .3s}
+.footer-social-links a:hover,.footer-social-links a:focus-visible{background:#a5623a;border-color:#a5623a}
+.footer-social-links svg{width:1.6rem;height:1.6rem;fill:currentColor;flex:none}
+@media(max-width:700px){.footer-social-links a{flex:1 1 100%}}
