@@ -5,7 +5,7 @@ var ART_SECTIONS = [
   { id: 'island-women', title: 'Island Women',
     titles: ['Hibiscus Waltz','Hibiscus Light','Under Tropical Skies','Island Pause','Golden Skies','Island Grace','Golden Hour','Breathe','Moonlit Canopy','The Quiet Within','Beyond the Break','Blooming Quiet','Surfside Serenity','Coastal Daydream','Hibiscus Bloom','Soft Horizon','Golden Swell','Her Own Light','Whispering Palms','Island Bloom','Garden Hibiscus','Moon Over Palms','Pink Grove','Soft Bloom','Sunlit Break','Under the Stars','Golden Dance'] },
   { id: 'fish-birds-palms', title: 'Fish, Birds & Palms',
-    titles: ['Island Waters','Tropical Treasures','Aloha Road','36 Palms','Green Current','Two of a Kind','Island Stories','Island Symbols'] }
+    titles: ['Blue Reef','Tropical Treasures','Aloha Road','36 Palms','Green Current','Two of a Kind','Island Stories','Island Symbols'] }
 ];
 
 function norm(s){ return (s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
