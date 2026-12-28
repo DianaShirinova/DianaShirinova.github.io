@@ -27,6 +27,24 @@
      "src": "images/paintings/03-unbridled-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in a wide orange cowboy hat and brown leather jacket beside a chestnut and white horse",
+   "tags": [
+    "animal",
+    "blue sky",
+    "brown leather jacket",
+    "cowboy hat",
+    "cowgirl",
+    "figurative",
+    "horse",
+    "long hair",
+    "modern",
+    "portrait",
+    "ranch",
+    "rider",
+    "western",
+    "wind",
+    "woman"
    ]
   },
   {
@@ -53,6 +71,24 @@
      "src": "images/paintings/05-island-waters-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Spotted blue fish on a soft green background with checkered borders",
+   "tags": [
+    "beach house",
+    "blue fish",
+    "checkered border",
+    "coastal",
+    "fish",
+    "folk art",
+    "graphic",
+    "green",
+    "hawaii",
+    "horizontal",
+    "kitchen art",
+    "ocean",
+    "sea life",
+    "spotted fish",
+    "whimsical"
    ]
   },
   {
@@ -81,6 +117,24 @@
      "src": "images/paintings/06-ride-the-tide-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Cowboy in a brown shirt with pink stars carrying a cream surfboard among waves",
+   "tags": [
+    "brown",
+    "coastal cowboy",
+    "cowboy",
+    "cowboy hat",
+    "figurative",
+    "hawaii",
+    "palm leaves",
+    "pink stars",
+    "retro",
+    "sage green",
+    "stripes",
+    "surfboard",
+    "surfer",
+    "waves",
+    "western"
    ]
   },
   {
@@ -109,6 +163,24 @@
      "src": "images/paintings/07-hibiscus-light-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in a rose pink dress surrounded by pale yellow hibiscus flowers",
+   "tags": [
+    "floral",
+    "freckles",
+    "green leaves",
+    "hawaii",
+    "hibiscus",
+    "modern",
+    "portrait",
+    "rose pink",
+    "sage",
+    "stylized",
+    "textured",
+    "tropical",
+    "woman",
+    "yellow flowers",
+    "yellow hibiscus"
    ]
   },
   {
@@ -123,7 +195,7 @@
     "#E2B458",
     "#E9D3A7"
    ],
-   "description": "Chasing the Swell\nEvery wave begins long before it reaches the shore.\nIt starts beyond the horizon, gathering strength with quiet purpose, inviting those willing to meet it.\nChasing the Swell captures the anticipation that exists before the first ride—the moment when possibility outweighs certainty. Carrying the boards with calm confidence, the figure moves toward the ocean knowing that every day on the water is different, and that is exactly what makes it worthwhile.\nInspired by the rhythm of coastal life, this painting is about trusting the journey rather than trying to control it. The sea teaches patience, resilience, and the joy of beginning again with every tide.\nSome horizons are not meant to be watched.\nThey are meant to be followed.",
+   "description": "Chasing the Swell\nEvery wave begins long before it reaches the shore.\nIt starts beyond the horizon, gathering strength with quiet purpose, inviting those willing to meet it.\nChasing the Swell captures the anticipation that exists before the first ride—the moment when possibility outweighs certainty. Carrying the board with calm confidence, the figure moves toward the ocean knowing that every day on the water is different, and that is exactly what makes it worthwhile.\nInspired by the rhythm of coastal life, this painting is about trusting the journey rather than trying to control it. The sea teaches patience, resilience, and the joy of beginning again with every tide.\nSome horizons are not meant to be watched.\nThey are meant to be followed.",
    "status": "Sold",
    "listing": "print",
    "shopifyHandle": "chasing-the-swell-art-print",
@@ -137,6 +209,24 @@
      "src": "images/paintings/08-chasing-the-swell-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Cowboy in a white shirt with red stars carrying a yellow surfboard on deep green",
+   "tags": [
+    "coastal cowboy",
+    "cowboy",
+    "cowboy hat",
+    "figurative",
+    "green",
+    "hawaii",
+    "modern",
+    "palm leaves",
+    "red stars",
+    "retro",
+    "stripes",
+    "surfboard",
+    "surfer",
+    "western",
+    "yellow surfboard"
    ]
   },
   {
@@ -165,6 +255,24 @@
      "src": "images/paintings/09-golden-hour-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman with a white hibiscus in her dark hair in front of a yellow surfboard on pink",
+   "tags": [
+    "beach",
+    "figurative",
+    "hawaii",
+    "hibiscus",
+    "island",
+    "long hair",
+    "pink",
+    "portrait",
+    "summer",
+    "surfboard",
+    "surfer girl",
+    "tropical",
+    "white hibiscus",
+    "woman",
+    "yellow"
    ]
   },
   {
@@ -193,6 +301,24 @@
      "src": "images/paintings/10-under-tropical-skies-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in blue with a red flower in her hair under dark palm leaves on pink",
+   "tags": [
+    "blue",
+    "boho",
+    "bold",
+    "dark green",
+    "flower in hair",
+    "hawaii",
+    "modern",
+    "palm leaves",
+    "pink",
+    "portrait",
+    "red flower",
+    "stylized",
+    "textured",
+    "tropical",
+    "woman"
    ]
   },
   {
@@ -209,7 +335,25 @@
    ],
    "description": "Tropical Treasures\nThe most meaningful treasures are rarely the ones we keep.\nThey are the moments we collect—the warmth of the sun, the scent of blooming hibiscus, the taste of fresh fruit, the sound of waves, and the quiet joy of life lived close to nature.\nTropical Treasures is a celebration of those simple gifts. Each element tells its own story, yet together they create a portrait of island life—vibrant, unhurried, and deeply connected to the sea. A palm reaching toward the sky, tropical blooms, ocean harvest, surf culture, and the colors of endless summer become symbols of gratitude for the beauty found in everyday moments.\nInspired by the rhythm of the tropics, this painting reminds us that paradise is not defined by luxury, but by the richness of ordinary days shared with nature.\nThe greatest treasures are the ones that become part of the way we live.",
    "status": "Sold",
-   "showOriginal": true
+   "showOriginal": true,
+   "alt": "Palm tree, pineapple, papaya, crab, fish, hibiscus and surfboard scattered on pink",
+   "tags": [
+    "palm tree",
+    "pineapple",
+    "papaya",
+    "avocado",
+    "crab",
+    "fish",
+    "hibiscus",
+    "surfboard",
+    "sun",
+    "waves",
+    "pink",
+    "checkered border",
+    "pattern",
+    "tropical",
+    "hawaii"
+   ]
   },
   {
    "title": "Breathe",
@@ -237,6 +381,24 @@
      "src": "images/paintings/12-breathe-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Profile of a woman with closed eyes and a white flower among green monstera leaves",
+   "tags": [
+    "botanical",
+    "calm",
+    "eyes closed",
+    "figurative",
+    "gray",
+    "green",
+    "hawaii",
+    "monstera",
+    "nature",
+    "portrait",
+    "profile",
+    "red lips",
+    "tropical leaves",
+    "white flower",
+    "woman"
    ]
   },
   {
@@ -265,6 +427,24 @@
      "src": "images/paintings/13-island-pause-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in striped trousers resting in a beach chair under palm leaves on pink",
+   "tags": [
+    "beach chair",
+    "figurative",
+    "green",
+    "hawaii",
+    "palm leaves",
+    "pink",
+    "relaxing",
+    "retro",
+    "seated woman",
+    "striped pants",
+    "sun",
+    "tropical",
+    "vacation",
+    "white hibiscus",
+    "woman"
    ]
   },
   {
@@ -293,6 +473,24 @@
      "src": "images/paintings/14-moonlit-canopy-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in pale blue under large dark palm leaves with a moon in a pink sky",
+   "tags": [
+    "blue",
+    "boho",
+    "bold",
+    "dark green",
+    "hawaii",
+    "modern",
+    "moon",
+    "palm leaves",
+    "pink sky",
+    "portrait",
+    "stylized",
+    "textured",
+    "tropical",
+    "tropical leaves",
+    "woman"
    ]
   },
   {
@@ -321,6 +519,24 @@
      "src": "images/paintings/15-blooming-quiet-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in a cream robe on a brown background scattered with small white blossoms",
+   "tags": [
+    "blossoms",
+    "boho",
+    "brown",
+    "cream",
+    "earth tones",
+    "hawaii",
+    "long hair",
+    "portrait",
+    "robe",
+    "serene",
+    "stylized",
+    "terracotta",
+    "textured",
+    "white flowers",
+    "woman"
    ]
   },
   {
@@ -349,6 +565,24 @@
      "src": "images/paintings/16-surfside-serenity-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in a cream robe in front of a yellow surfboard and green leaves on dusty pink",
+   "tags": [
+    "beach",
+    "boho",
+    "cream",
+    "dusty pink",
+    "earth tones",
+    "green leaves",
+    "hawaii",
+    "modern",
+    "portrait",
+    "serene",
+    "stylized",
+    "surfboard",
+    "textured",
+    "tropical",
+    "woman"
    ]
   },
   {
@@ -367,19 +601,37 @@
    "status": "Sold",
    "listing": "print",
    "showOriginal": true,
-   "shopifyHandle": "coastal-daydream"
+   "shopifyHandle": "coastal-daydream",
+   "alt": "Woman in an ocean blue robe with a striped surfboard, palm leaves and a pink sky",
+   "tags": [
+    "beach",
+    "blue",
+    "boho",
+    "hawaii",
+    "modern",
+    "palm leaves",
+    "pink sky",
+    "portrait",
+    "stylized",
+    "sun",
+    "surfboard",
+    "textured",
+    "tropical",
+    "turquoise",
+    "woman"
+   ]
   },
   {
    "title": "Hibiscus Bloom",
-   "src": "images/paintings/19-hibiscus-bloom.jpg",
-   "w": 1280,
-   "h": 1279,
+   "src": "images/new/hibiscus-bloom.jpg",
+   "w": 988,
+   "h": 988,
    "palette": [
-    "#373B24",
-    "#982754",
-    "#656856",
-    "#A68A64",
-    "#BAA695"
+    "#893451",
+    "#8F7A5B",
+    "#AE9F85",
+    "#BFBDC3",
+    "#D1CFD6"
    ],
    "description": "Hibiscus Bloom\nSome flowers don't simply bloom—they transform the atmosphere around them.\nHibiscus Bloom is a celebration of color, grace, and the joyful spirit of the tropics. Surrounded by vibrant pink hibiscus blossoms, the figure radiates quiet confidence, as though nature itself has paused to frame a single beautiful moment.\n\nThe soft sage background allows the brilliant flowers to glow, while the flowing white garment brings balance and lightness to the composition. Delicate details—the subtle gaze, gentle expression, and sparkling earrings—add warmth and personality without disturbing the painting's peaceful rhythm.\n\nInspired by Hawaii's lush gardens and the iconic hibiscus flower, this artwork captures the feeling of walking through warm island air filled with blossoms, sunshine, and gentle breezes. It is a reminder that beauty is often found in the simplest moments, when we allow ourselves to slow down and notice what is already around us.\n\nA timeless tribute to tropical elegance, feminine strength, and the vibrant spirit of island life.",
    "status": "Sold",
@@ -388,13 +640,31 @@
    "showOriginal": true,
    "photos": [
     {
-     "src": "images/paintings/19-hibiscus-bloom.jpg",
+     "src": "images/new/hibiscus-bloom.jpg",
      "label": "Original"
     },
     {
-     "src": "images/paintings/19-hibiscus-bloom-alt1.jpg",
+     "src": "images/new/hibiscus-bloom-room.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in white with sparkling earrings under bright pink hibiscus on olive green",
+   "tags": [
+    "boho",
+    "earrings",
+    "floral",
+    "hawaii",
+    "hibiscus",
+    "modern",
+    "olive green",
+    "pink flowers",
+    "pink hibiscus",
+    "portrait",
+    "stylized",
+    "textured",
+    "tropical",
+    "white",
+    "woman"
    ]
   },
   {
@@ -413,7 +683,7 @@
    "status": "Sold",
    "listing": "print",
    "showOriginal": true,
-   "shopifyHandle": "soft-horizon",
+   "shopifyHandle": "soft-horizon-art-print",
    "photos": [
     {
      "src": "images/paintings/21-soft-horizon.jpg",
@@ -423,6 +693,24 @@
      "src": "images/paintings/21-soft-horizon-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in a pale pink robe with a white flower in her hair on a brown background",
+   "tags": [
+    "blush pink",
+    "boho",
+    "brown",
+    "earth tones",
+    "flower in hair",
+    "hawaii",
+    "long hair",
+    "minimalist",
+    "portrait",
+    "robe",
+    "serene",
+    "stylized",
+    "textured",
+    "white flower",
+    "woman"
    ]
   },
   {
@@ -440,7 +728,7 @@
    "description": "Golden Swell\nThere is a moment before stepping into the water when everything feels possible. The board rests nearby, the breeze carries the scent of salt, and the ocean quietly waits.\nGolden Swell captures that anticipation through a calm, contemplative figure framed by tropical leaves and a sunlit surfboard. Painted in warm earth tones and soft coastal blues, the composition reflects the effortless rhythm of island life—where adventure is balanced by stillness, and every wave begins with a quiet pause.\nRather than portraying action, the painting celebrates the peaceful moments that surround it. It is about slowing down, listening to the ocean, and finding confidence in simply being present.\nWith its contemporary tropical aesthetic and clean, modern forms, Golden Swell brings warmth, light, and a sense of relaxed coastal living into any space. It serves as a gentle reminder that some of life's most meaningful journeys begin long before the first wave is caught.",
    "listing": "print",
    "showOriginal": true,
-   "shopifyHandle": "golden-swell",
+   "shopifyHandle": "golden-swell-art-print",
    "photos": [
     {
      "src": "images/paintings/22-golden-swell.jpg",
@@ -451,7 +739,25 @@
      "label": "In the interior"
     }
    ],
-   "status": "Sold"
+   "status": "Sold",
+   "alt": "Woman in terracotta beside a yellow surfboard, palm leaves and a blue sky",
+   "tags": [
+    "beach",
+    "blue sky",
+    "boho",
+    "coastal",
+    "hawaii",
+    "modern",
+    "palm leaves",
+    "portrait",
+    "stylized",
+    "surfboard",
+    "terracotta",
+    "textured",
+    "tropical",
+    "woman",
+    "yellow surfboard"
+   ]
   },
   {
    "title": "Golden Skies",
@@ -469,7 +775,7 @@
    "status": "Sold",
    "listing": "print",
    "showOriginal": true,
-   "shopifyHandle": "golden-skies",
+   "shopifyHandle": "golden-skies-art-print",
    "photos": [
     {
      "src": "images/paintings/23-golden-skies.jpg",
@@ -479,6 +785,24 @@
      "src": "images/paintings/23-golden-skies-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in a cream robe under golden stars on a brown sky",
+   "tags": [
+    "boho",
+    "brown",
+    "celestial",
+    "cream",
+    "earth tones",
+    "gold stars",
+    "long hair",
+    "night sky",
+    "portrait",
+    "robe",
+    "serene",
+    "stars",
+    "stylized",
+    "textured",
+    "woman"
    ]
   },
   {
@@ -493,7 +817,7 @@
     "#B9A695",
     "#E8D596"
    ],
-   "description": "Her Own Light\nThe brightest kind of confidence is often the quietest. It doesn't seek attention—it simply glows.\nIsland Bloom captures that gentle radiance through a serene figure adorned with a vibrant tropical flower, surrounded by bold palm leaves that frame the composition like a peaceful island sanctuary. The flowing golden garment reflects the warmth of morning light, while the soft neutral background allows every color and gesture to breathe.\n\nInspired by the effortless beauty of tropical life, this painting celebrates the moments when we feel most connected to ourselves and the world around us. The vivid blossom symbolizes joy and renewal, while the calm expression invites the viewer to slow down and embrace the simple pleasures of sunshine, nature, and stillness.\n\nBlending contemporary portraiture with a modern tropical aesthetic, Island Bloom brings warmth, optimism, and timeless elegance into any home. It is a reminder that, like the flowers that bloom beneath the island sun, our brightest moments often come from simply being ourselves.",
+   "description": "Her Own Light\nThe brightest kind of confidence is often the quietest. It doesn't seek attention—it simply glows.\nHer Own Light captures that gentle radiance through a serene figure adorned with a vibrant tropical flower, surrounded by bold palm leaves that frame the composition like a peaceful island sanctuary. The flowing golden garment reflects the warmth of morning light, while the soft neutral background allows every color and gesture to breathe.\n\nInspired by the effortless beauty of tropical life, this painting celebrates the moments when we feel most connected to ourselves and the world around us. The vivid blossom symbolizes joy and renewal, while the calm expression invites the viewer to slow down and embrace the simple pleasures of sunshine, nature, and stillness.\n\nBlending contemporary portraiture with a modern tropical aesthetic, Her Own Light brings warmth, optimism, and timeless elegance into any home. It is a reminder that, like the flowers that bloom beneath the island sun, our brightest moments often come from simply being ourselves.",
    "status": "Sold",
    "listing": "print",
    "showOriginal": true,
@@ -507,6 +831,24 @@
      "src": "images/paintings/24-island-bloom-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in yellow with a bright red flower in her hair under a dark palm leaf",
+   "tags": [
+    "boho",
+    "bold",
+    "dark green",
+    "gray",
+    "hawaii",
+    "island",
+    "modern",
+    "palm leaves",
+    "portrait",
+    "red flower",
+    "stylized",
+    "textured",
+    "tropical",
+    "woman",
+    "yellow"
    ]
   },
   {
@@ -525,7 +867,7 @@
    "status": "Sold",
    "listing": "print",
    "showOriginal": true,
-   "shopifyHandle": "island-grace",
+   "shopifyHandle": "island-grace-1-art-print",
    "photos": [
     {
      "src": "images/paintings/25-island-grace.jpg",
@@ -535,10 +877,28 @@
      "src": "images/paintings/25-island-grace-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in coral with a flower in her hair and two white birds on a gray sky",
+   "tags": [
+    "birds",
+    "boho",
+    "calm",
+    "coral",
+    "flower in hair",
+    "gray",
+    "hawaii",
+    "modern",
+    "peaceful",
+    "peach",
+    "portrait",
+    "stylized",
+    "textured",
+    "white birds",
+    "woman"
    ]
   },
   {
-   "title": "The Coastal rider",
+   "title": "The Coastal Rider",
    "src": "images/paintings/28-the-coastal-rider.jpg",
    "w": 1280,
    "h": 1279,
@@ -549,7 +909,7 @@
     "#BAA695",
     "#ECC39B"
    ],
-   "description": "The Coastal rider\n\nSome people chase waves. Others simply belong to them.\n\nWith a surfboard tucked under one arm and the quiet confidence of someone who knows the rhythm of the sea, The Coastal Rider captures a life shaped by salt air, warm light, and unhurried mornings. The oversized hat, weathered stars, and soft earth tones blend the spirit of the American West with the freedom of the coastline, creating a portrait that feels both familiar and timeless.\n\nThis piece is a celebration of those who carry the ocean with them wherever they go—a reminder that adventure doesn’t always begin with movement. Sometimes it begins with standing still, listening to the tide, and knowing exactly where you belong.",
+   "description": "The Coastal Rider\n\nSome people chase waves. Others simply belong to them.\n\nWith a surfboard tucked under one arm and the quiet confidence of someone who knows the rhythm of the sea, The Coastal Rider captures a life shaped by salt air, warm light, and unhurried mornings. The oversized hat, weathered stars, and soft earth tones blend the spirit of the American West with the freedom of the coastline, creating a portrait that feels both familiar and timeless.\n\nThis piece is a celebration of those who carry the ocean with them wherever they go—a reminder that adventure doesn’t always begin with movement. Sometimes it begins with standing still, listening to the tide, and knowing exactly where you belong.",
    "photos": [
     {
      "src": "images/paintings/28-the-coastal-rider.jpg",
@@ -626,6 +986,24 @@
      "src": "images/paintings/28-the-coastal-rider-print8.jpg",
      "label": "Print"
     }
+   ],
+   "alt": "Cowboy in a blue shirt with stars holding a cream surfboard under a striped awning",
+   "tags": [
+    "blue",
+    "brown",
+    "coastal cowboy",
+    "cowboy",
+    "cowboy hat",
+    "figurative",
+    "hawaii",
+    "modern",
+    "retro",
+    "stars",
+    "striped awning",
+    "stripes",
+    "surfboard",
+    "surfer",
+    "western"
    ]
   },
   {
@@ -644,7 +1022,7 @@
    "status": "Sold",
    "listing": "print",
    "showOriginal": true,
-   "shopifyHandle": "whispering-palms",
+   "shopifyHandle": "whispering-palms-art-print",
    "photos": [
     {
      "src": "images/paintings/26-whispering-palms.jpg",
@@ -654,6 +1032,24 @@
      "src": "images/paintings/26-whispering-palms-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in dusty rose with pearl earrings in front of a large green monstera leaf",
+   "tags": [
+    "boho",
+    "botanical",
+    "cream",
+    "dusty rose",
+    "green",
+    "hawaii",
+    "modern",
+    "monstera",
+    "pearl earrings",
+    "portrait",
+    "serene",
+    "stylized",
+    "textured",
+    "tropical leaves",
+    "woman"
    ]
   },
   {
@@ -672,7 +1068,25 @@
    "status": "Sold",
    "listing": "print",
    "showOriginal": true,
-   "shopifyHandle": "wild-companion-2-art-print"
+   "shopifyHandle": "wild-companion-2-art-print",
+   "alt": "Cowboy in a yellow shirt with stars carrying a shark under a red striped awning",
+   "tags": [
+    "coastal cowboy",
+    "cowboy",
+    "cowboy hat",
+    "figurative",
+    "green",
+    "hawaii",
+    "humor",
+    "ocean",
+    "shark",
+    "stars",
+    "striped awning",
+    "stripes",
+    "western",
+    "whimsical",
+    "yellow shirt"
+   ]
   },
   {
    "title": "The Quiet Within",
@@ -710,7 +1124,25 @@
     }
    ],
    "showOriginal": true,
-   "status": "Sold"
+   "status": "Sold",
+   "alt": "Woman in a cream robe on taupe inside a border of painted diamonds and dots",
+   "tags": [
+    "woman",
+    "portrait",
+    "cream",
+    "taupe",
+    "neutral",
+    "earth tones",
+    "decorative border",
+    "diamond pattern",
+    "robe",
+    "long hair",
+    "calm",
+    "stylized",
+    "boho",
+    "textured",
+    "serene"
+   ]
   },
   {
    "title": "Wavebound",
@@ -740,6 +1172,24 @@
      "src": "images/paintings/35-wavebound-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Cowboy in a white shirt with red stars carrying a yellow surfboard on burgundy and green",
+   "tags": [
+    "burgundy",
+    "coastal cowboy",
+    "cowboy",
+    "cowboy hat",
+    "figurative",
+    "hawaii",
+    "minimalist",
+    "modern",
+    "red stars",
+    "square art",
+    "stripes",
+    "surfboard",
+    "surfer",
+    "western",
+    "yellow surfboard"
    ]
   },
   {
@@ -770,6 +1220,23 @@
      "src": "images/paintings/32-island-bloom-1-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman in a yellow dress with a pale yellow hibiscus in her hair on olive green",
+   "tags": [
+    "figurative",
+    "flower in hair",
+    "hawaii",
+    "hibiscus",
+    "island",
+    "long hair",
+    "minimalist",
+    "olive green",
+    "portrait",
+    "serene",
+    "tropical",
+    "woman",
+    "yellow dress",
+    "yellow hibiscus"
    ]
   },
   {
@@ -798,6 +1265,24 @@
      "src": "images/paintings/33-aloha-road-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Front view of a vintage green and cream surf van with an Aloha State license plate",
+   "tags": [
+    "aloha",
+    "beach",
+    "bus",
+    "camper van",
+    "coastal",
+    "cream",
+    "green",
+    "hawaii",
+    "nostalgia",
+    "retro",
+    "road trip",
+    "surf culture",
+    "surf van",
+    "travel",
+    "vintage van"
    ]
   },
   {
@@ -829,7 +1314,25 @@
     }
    ],
    "hero": 2,
-   "originalShopifyHandle": "island-outlaw-1"
+   "originalShopifyHandle": "island-outlaw-1",
+   "alt": "Cowboy in a green shirt with stars holding a red crab under colorful pennants on yellow",
+   "tags": [
+    "beach",
+    "colorful",
+    "cowboy",
+    "cowboy hat",
+    "crab",
+    "hawaii",
+    "humor",
+    "kitchen art",
+    "pennants",
+    "red crab",
+    "seafood",
+    "stars",
+    "western",
+    "whimsical",
+    "yellow"
+   ]
   },
   {
    "title": "36 Palms",
@@ -857,6 +1360,24 @@
      "src": "images/paintings/palms-alt1.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Grid of thirty-six colorful palm trees on contrasting squares",
+   "tags": [
+    "beach house",
+    "color block",
+    "colorful",
+    "geometric",
+    "grid",
+    "hawaii",
+    "island",
+    "modern",
+    "palm trees",
+    "palms",
+    "pattern",
+    "pop art",
+    "retro",
+    "square art",
+    "tropical"
    ]
   },
   {
@@ -892,7 +1413,25 @@
    ],
    "status": "Sold",
    "featured": 3,
-   "hero": 1
+   "hero": 1,
+   "alt": "Woman with a pink hibiscus beside a tall pink surfboard and monstera leaves",
+   "tags": [
+    "beach",
+    "cream",
+    "figurative",
+    "flower",
+    "green",
+    "hawaii",
+    "hibiscus",
+    "island",
+    "monstera",
+    "pink",
+    "portrait",
+    "surfboard",
+    "surfer girl",
+    "tropical",
+    "woman"
+   ]
   },
   {
    "title": "After Hours",
@@ -921,7 +1460,25 @@
     }
    ],
    "status": "Sold",
-   "featured": 4
+   "featured": 4,
+   "alt": "Cowboy on a stool with a pale blue surfboard, wine-red wall and checkered floor",
+   "tags": [
+    "bar art",
+    "burgundy",
+    "checkered floor",
+    "coastal cowboy",
+    "cowboy",
+    "cowboy hat",
+    "figurative",
+    "hawaii",
+    "modern",
+    "retro",
+    "stars",
+    "stripes",
+    "surfboard",
+    "surfer",
+    "western"
+   ]
   },
   {
    "title": "Hibiscus Waltz",
@@ -947,6 +1504,24 @@
      "src": "images/new/hibiscus-waltz-room.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Woman dancing in a cream dress with pink flowers on a checkered floor",
+   "tags": [
+    "barefoot",
+    "checkered floor",
+    "cream",
+    "dance",
+    "dancer",
+    "dancing woman",
+    "figurative",
+    "floral dress",
+    "flowers",
+    "hawaii",
+    "hibiscus",
+    "movement",
+    "pink",
+    "romantic",
+    "tropical"
    ]
   },
   {
@@ -973,6 +1548,24 @@
      "src": "images/new/paniolo-serenade-room.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Hawaiian cowboy playing guitar on a stool beside a cream surfboard",
+   "tags": [
+    "checkered floor",
+    "cowboy",
+    "figurative",
+    "guitar",
+    "guitarist",
+    "hawaii",
+    "hawaiian cowboy",
+    "music",
+    "musician",
+    "paniolo",
+    "pink",
+    "retro",
+    "stars",
+    "surfboard",
+    "western"
    ]
   },
   {
@@ -999,6 +1592,508 @@
      "src": "images/new/paniolos-big-catch-room.jpg",
      "label": "In the interior"
     }
+   ],
+   "alt": "Hawaiian cowboy in a checkered shirt carrying a large tuna on a dark background",
+   "tags": [
+    "checkered shirt",
+    "cowboy",
+    "dark background",
+    "fish",
+    "fisherman",
+    "fishing",
+    "hawaii",
+    "hawaiian cowboy",
+    "kitchen art",
+    "ocean",
+    "paniolo",
+    "seafood",
+    "tuna",
+    "western",
+    "whimsical"
+   ]
+  },
+  {
+   "title": "Garden Hibiscus",
+   "src": "images/new/garden-hibiscus.jpg",
+   "w": 1280,
+   "h": 1279,
+   "palette": [
+    "#373B24",
+    "#982754",
+    "#656856",
+    "#A68A64",
+    "#BAA695"
+   ],
+   "description": "Deep pink hibiscus bloom across dark green, encircling a woman in pale yellow. Lush and warm, like standing in a Honolulu garden. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/garden-hibiscus.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/garden-hibiscus-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Woman in pale yellow with sparkling earrings under deep pink hibiscus on dark green",
+   "tags": [
+    "boho",
+    "dark green",
+    "earrings",
+    "floral",
+    "hawaii",
+    "hibiscus",
+    "modern",
+    "pink flowers",
+    "pink hibiscus",
+    "portrait",
+    "stylized",
+    "textured",
+    "tropical",
+    "woman",
+    "yellow"
+   ]
+  },
+  {
+   "title": "Moon Over Palms",
+   "src": "images/new/moon-over-palms.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#2C2E22",
+    "#71675A",
+    "#8B978E",
+    "#9EA396",
+    "#E9B193"
+   ],
+   "description": "A great palm fan opens behind a woman as a small moon hangs in the rosy sky. A serene evening scene in soft pink, green and blue. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/moon-over-palms.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/moon-over-palms-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Woman in teal under a dark fan palm with a pale moon in a peach sky",
+   "tags": [
+    "boho",
+    "dark green",
+    "evening",
+    "fan palm",
+    "hawaii",
+    "modern",
+    "moon",
+    "palm leaves",
+    "peach",
+    "portrait",
+    "stylized",
+    "teal",
+    "textured",
+    "tropical",
+    "woman"
+   ]
+  },
+  {
+   "title": "Pink Grove",
+   "src": "images/new/pink-grove.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#2C1C15",
+    "#8A5B48",
+    "#CD736F",
+    "#D07970",
+    "#D2826E"
+   ],
+   "description": "Broad green leaves frame a face against vivid pink, finished with a crisp black and white striped top. Bold and modern, a portrait with real presence. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/pink-grove.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/pink-grove-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Woman in a striped top between two green palm leaves on pink",
+   "tags": [
+    "bold",
+    "freckles",
+    "graphic",
+    "green",
+    "hawaii",
+    "modern",
+    "palm leaves",
+    "pink",
+    "pop art",
+    "portrait",
+    "square art",
+    "stripes",
+    "stylized",
+    "tropical",
+    "woman"
+   ]
+  },
+  {
+   "title": "Soft Bloom",
+   "src": "images/new/soft-bloom.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#69504B",
+    "#B08A85",
+    "#BC9893",
+    "#D7B988",
+    "#DFC18F"
+   ],
+   "description": "A pink flower rests in her hair as a woman stands against a warm golden background. Muted color and loose brushwork give the portrait a gentle, glowing quality. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/soft-bloom.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/soft-bloom-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Woman in dusty pink with a pink flower in her hair on golden yellow",
+   "tags": [
+    "boho",
+    "dusty pink",
+    "flower in hair",
+    "golden yellow",
+    "hawaii",
+    "long hair",
+    "minimalist",
+    "modern",
+    "pink flower",
+    "portrait",
+    "serene",
+    "soft colors",
+    "stylized",
+    "textured",
+    "woman"
+   ]
+  },
+  {
+   "title": "Sunlit Break",
+   "src": "images/new/sunlit-break.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#6D4C3E",
+    "#A07F70",
+    "#B59588",
+    "#D6A894",
+    "#E2D1B5"
+   ],
+   "description": "Bright rays spread across the sky behind a woman with long dark hair and a flowing, sea-washed dress. An energetic, sunny portrait that feels like the first warm morning of summer. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/sunlit-break.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/sunlit-break-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Woman in peach before a terracotta surfboard and bright sun rays on blue",
+   "tags": [
+    "beach",
+    "blue sky",
+    "hawaii",
+    "modern",
+    "peach",
+    "portrait",
+    "retro",
+    "stylized",
+    "sun",
+    "sun rays",
+    "surfboard",
+    "terracotta",
+    "textured",
+    "woman",
+    "yellow"
+   ]
+  },
+  {
+   "title": "Under the Stars",
+   "src": "images/new/under-the-stars.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#36231E",
+    "#987363",
+    "#817E78",
+    "#85817B",
+    "#989088"
+   ],
+   "description": "A woman tilts her head beneath large dark stars scattered across a muted blue sky. A thoughtful, graphic portrait for night dreamers. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/under-the-stars.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/under-the-stars-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Woman in a black and cream striped top tilting her head under three dark stars on blue",
+   "tags": [
+    "black and white",
+    "black stars",
+    "blue",
+    "bold",
+    "freckles",
+    "graphic",
+    "modern",
+    "pop art",
+    "portrait",
+    "square art",
+    "stars",
+    "stripes",
+    "stylized",
+    "whimsical",
+    "woman"
+   ]
+  },
+  {
+   "title": "Golden Dance",
+   "src": "images/new/golden-dance.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#221C16",
+    "#B28167",
+    "#BE9171",
+    "#CBA670",
+    "#DAB67E"
+   ],
+   "description": "A mermaid with a golden tail lifts her hands through a soft pink sea, her long black hair flowing behind her. The painting celebrates grace and the joy of moving to your own rhythm. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/golden-dance.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/golden-dance-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Mermaid with a golden tail and long black hair raising her hands on soft pink",
+   "tags": [
+    "beach house",
+    "dance",
+    "fantasy",
+    "figurative",
+    "flower in hair",
+    "gold",
+    "golden tail",
+    "hawaii",
+    "long black hair",
+    "mermaid",
+    "ocean",
+    "pink",
+    "sea",
+    "seashells",
+    "tropical"
+   ]
+  },
+  {
+   "title": "Green Current",
+   "src": "images/new/green-current.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#7B684D",
+    "#787B6F",
+    "#7C8279",
+    "#878B83",
+    "#B3A696"
+   ],
+   "description": "A speckled green fish swims through cool blue-gray, surrounded by a hand-painted checkered frame. Playful pattern and simple form make it an easy companion for a kitchen, hallway or beach house. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/green-current.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/green-current-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Spotted green fish on blue-gray inside a checkered frame",
+   "tags": [
+    "beach house",
+    "blue gray",
+    "checkered border",
+    "coastal",
+    "fish",
+    "folk art",
+    "graphic",
+    "green fish",
+    "hawaii",
+    "horizontal",
+    "kitchen art",
+    "ocean",
+    "sea life",
+    "spotted fish",
+    "whimsical"
+   ]
+  },
+  {
+   "title": "Two of a Kind",
+   "src": "images/new/two-of-a-kind.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#43211E",
+    "#58532E",
+    "#69643F",
+    "#BDA085",
+    "#D1B296"
+   ],
+   "description": "Two birds in matching diamond patterns fly toward each other across a rich olive field. A simple, joyful image of partnership, made for a shared space. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/two-of-a-kind.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/two-of-a-kind-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Two birds with a burgundy and cream diamond pattern on olive green",
+   "tags": [
+    "birds",
+    "burgundy",
+    "checkered",
+    "cream",
+    "diamond pattern",
+    "folk art",
+    "geometric",
+    "graphic",
+    "horizontal",
+    "love",
+    "modern",
+    "olive green",
+    "pair",
+    "two birds",
+    "whimsical"
+   ]
+  },
+  {
+   "title": "Island Stories",
+   "src": "images/new/island-stories.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#4A1E08",
+    "#52543E",
+    "#A59380",
+    "#E8B28E",
+    "#E7C9AD"
+   ],
+   "description": "A grid of hand-painted motifs gathers the shapes of the islands: sea, plants, sunshine and more. Read it like a diary, one square at a time. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/island-stories.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/island-stories-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Geometric grid with a sun, bird, palm tree, papaya, fish and hibiscus",
+   "tags": [
+    "bird",
+    "color block",
+    "eye",
+    "fish",
+    "folk art",
+    "geometric",
+    "grid",
+    "hawaii",
+    "hibiscus",
+    "modern",
+    "palm tree",
+    "papaya",
+    "pattern",
+    "sun",
+    "symbols"
+   ]
+  },
+  {
+   "title": "Island Symbols",
+   "src": "images/new/island-symbols.jpg",
+   "w": 988,
+   "h": 988,
+   "palette": [
+    "#58280E",
+    "#83948C",
+    "#9F8E79",
+    "#B6A279",
+    "#D4BA95"
+   ],
+   "description": "Waves, leaves, sun and fruit come together in a patchwork of small painted squares. Each tile holds a little piece of island life, and new details appear the longer you look. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/island-symbols.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/island-symbols-room.jpg",
+     "label": "In the interior"
+    }
+   ],
+   "alt": "Geometric grid with a sea turtle, waves, palm tree, hibiscus, bananas and birds",
+   "tags": [
+    "bananas",
+    "birds",
+    "color block",
+    "fish",
+    "folk art",
+    "geometric",
+    "grid",
+    "hawaii",
+    "hibiscus",
+    "modern",
+    "palm tree",
+    "sea turtle",
+    "sun",
+    "symbols",
+    "waves"
    ]
   }
  ]

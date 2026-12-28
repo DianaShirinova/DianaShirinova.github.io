@@ -21,10 +21,10 @@ function buildRows(){
 
     var imgs = document.createElement('div');
     imgs.className = 'row-imgs';
-    [[w.main, w.title], [w.room, w.title + ', in a room']].forEach(function(x){
+    [[w.main, pi >= 0 ? artAlt(PAINTINGS[pi]) : w.title], [w.room, w.title + ', in a room']].forEach(function(x){
       var a = document.createElement('button');
       a.type = 'button'; a.className = 'row-img'; a.onclick = open;
-      a.setAttribute('aria-label', x[1]);
+      a.setAttribute('aria-label', 'View ' + w.title);
       var im = document.createElement('img');
       im.src = x[0]; im.alt = x[1]; im.loading = 'lazy'; im.decoding = 'async';
       a.appendChild(im); imgs.appendChild(a);

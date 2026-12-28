@@ -85,6 +85,9 @@ var GALLERY_FILTER = null; /* set by buildGallery(predicate); lightbox nav (prev
    falls back to originalShopifyHandle first, then shopifyHandle. */
 var BUY_CONTEXT = window.BUY_CONTEXT || null;
 
+/* Image alt text: title plus the short visual description from paintings.json */
+function artAlt(p){ return p.alt ? p.title + ', acrylic painting. ' + p.alt : p.title; }
+
 function deriveCollections(){
   PALETTES = PAINTINGS.map(function(p){ return p.palette || []; });
   FEATURED = PAINTINGS
@@ -492,7 +495,7 @@ function showPhoto(idx, phIdx){
   var photos = getPhotos(idx);
   var ph = photos[phIdx] || photos[0];
   lbImg.src = ph.src;
-  lbImg.alt = PAINTINGS[idx].title + (ph.label ? ' — ' + ph.label : '');
+  lbImg.alt = artAlt(PAINTINGS[idx]) + (ph.label ? ' — ' + ph.label : '');
   var nodes = lbThumbs.querySelectorAll('.lb-thumb');
   for (var i = 0; i < nodes.length; i++){
     nodes[i].classList.toggle('active', i === phIdx);
@@ -581,7 +584,7 @@ function buildHeroFloats(){
     var img = document.createElement('img');
     img.className = 'float-img';
     img.src = PAINTINGS[idx].src;
-    img.alt = PAINTINGS[idx].title;
+    img.alt = artAlt(PAINTINGS[idx]);
     img.width = PAINTINGS[idx].w;
     img.height = PAINTINGS[idx].h;
     heroFloats.appendChild(img);
@@ -628,7 +631,7 @@ function buildFeatured(){
     });
 
     var fimg = document.createElement('img');
-    fimg.src = p.src; fimg.alt = p.title; fimg.loading = 'lazy'; fimg.decoding = 'async';
+    fimg.src = p.src; fimg.alt = artAlt(p); fimg.loading = 'lazy'; fimg.decoding = 'async';
     fimg.width = p.w; fimg.height = p.h;
 
     var badge = document.createElement('span');
@@ -712,7 +715,7 @@ function buildGallery(predicate, opts){
       ? (p.printSrc || (p.printPhotos && p.printPhotos[0] && p.printPhotos[0].src) || null) : null;
     var usePrint = !!printCover;
     img.src = usePrint ? printCover : p.src;
-    img.alt = p.title;
+    img.alt = artAlt(p);
     img.loading = 'lazy';
     img.decoding = 'async';
     if (!usePrint){ img.width = p.w; img.height = p.h; }

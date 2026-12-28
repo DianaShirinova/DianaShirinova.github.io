@@ -3,12 +3,26 @@ var ART_SECTIONS = [
   { id: 'cowboys-surfers', title: 'Cowboys & Surfers',
     titles: ['Paniolo Serenade','Paniolo’s Big Catch','Unbridled','Ride the Tide','Chasing the Swell','The Coastal Rider','Wild Companion','Wavebound','Island Outlaw','After Hours'] },
   { id: 'island-women', title: 'Island Women',
-    titles: ['Hibiscus Waltz','Hibiscus Light','Under Tropical Skies','Island Pause','Golden Skies','Island Grace','Golden Hour','Breathe','Moonlit Canopy','The Quiet Within','Beyond the Break','Blooming Quiet','Surfside Serenity','Coastal Daydream','Hibiscus Bloom','Soft Horizon','Golden Swell','Her Own Light','Whispering Palms','Island Bloom'] },
+    titles: ['Hibiscus Waltz','Hibiscus Light','Under Tropical Skies','Island Pause','Golden Skies','Island Grace','Golden Hour','Breathe','Moonlit Canopy','The Quiet Within','Beyond the Break','Blooming Quiet','Surfside Serenity','Coastal Daydream','Hibiscus Bloom','Soft Horizon','Golden Swell','Her Own Light','Whispering Palms','Island Bloom','Garden Hibiscus','Moon Over Palms','Pink Grove','Soft Bloom','Sunlit Break','Under the Stars','Golden Dance'] },
   { id: 'fish-birds-palms', title: 'Fish, Birds & Palms',
-    titles: ['Island Waters','Tropical Treasures','Aloha Road','36 Palms'] }
+    titles: ['Island Waters','Tropical Treasures','Aloha Road','36 Palms','Green Current','Two of a Kind','Island Stories','Island Symbols'] }
 ];
 
 function norm(s){ return (s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+
+/* Structured data for search engines, built from paintings.json (tags become keywords) */
+function addArtworkData(){
+  var items = PAINTINGS.filter(function(p){ return p.showOriginal !== false; }).map(function(p, i){
+    return { '@type': 'ListItem', position: i + 1, item: {
+      '@type': 'VisualArtwork', name: p.title, image: new URL(p.src, location.href).href,
+      description: p.alt || p.title, keywords: (p.tags || []).join(', '),
+      artform: 'Painting', artMedium: 'Acrylic', artworkSurface: 'Canvas',
+      creator: { '@type': 'Person', name: 'Diana Shirinova', url: 'https://dianashirinova.com/' } } };
+  });
+  var s = document.createElement('script'); s.type = 'application/ld+json';
+  s.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Original Artwork by Diana Shirinova', itemListElement: items });
+  document.head.appendChild(s);
+}
 
 /* Originals page: one section per series, big works, room photo appears on hover */
 function buildOriginalSections(){
@@ -43,7 +57,7 @@ function buildOriginalSections(){
       var b = document.createElement('button'); b.type = 'button'; b.className = 'work-img';
       b.setAttribute('aria-label', 'View ' + p.title);
       b.style.aspectRatio = (p.w && p.h) ? (p.w + ' / ' + p.h) : '1 / 1';
-      var a = document.createElement('img'); a.className = 'work-main'; a.src = base; a.alt = p.title; a.loading = 'lazy'; a.decoding = 'async';
+      var a = document.createElement('img'); a.className = 'work-main'; a.src = base; a.alt = artAlt(p); a.loading = 'lazy'; a.decoding = 'async';
       b.appendChild(a);
       if(room){
         var r = document.createElement('img'); r.className = 'work-room'; r.src = room; r.alt = p.title + ', in a room'; r.loading = 'lazy'; r.decoding = 'async';
@@ -60,6 +74,7 @@ function buildOriginalSections(){
     });
     sec.appendChild(grid); host.appendChild(sec);
   });
+  addArtworkData();
   if(location.hash){
     var el = document.getElementById(location.hash.slice(1));
     if(el) setTimeout(function(){ el.scrollIntoView(); }, 60);
