@@ -2095,6 +2095,148 @@
     "symbols",
     "waves"
    ]
+  },
+  {
+   "title": "Once Upon a Garden",
+   "src": "images/new/once-upon-a-garden.jpg",
+   "w": 1164,
+   "h": 1280,
+   "palette": [
+    "#3E2F31",
+    "#433334",
+    "#7A5947",
+    "#AB866B",
+    "#D6C399"
+   ],
+   "description": "A woman wears a wide cream coat where a whole garden is in bloom, like a page from a fairy tale. Against the deep plum background, every petal and leaf seems to glow. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/once-upon-a-garden.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/once-upon-a-garden-room.jpg",
+     "label": "In the interior"
+    },
+    {
+     "src": "images/new/once-upon-a-garden-full.jpg",
+     "label": "Full view"
+    }
+   ],
+   "alt": "Woman with long brown hair in a cream coat covered with colourful flowers on a deep plum background",
+   "tags": [
+    "botanical",
+    "cream",
+    "figurative",
+    "floral",
+    "floral coat",
+    "flowers",
+    "folk art",
+    "garden",
+    "hawaii",
+    "island woman",
+    "plum",
+    "portrait",
+    "wildflowers",
+    "woman"
+   ]
+  },
+  {
+   "title": "Walking to the Waves",
+   "src": "images/new/walking-to-the-waves.jpg",
+   "w": 1164,
+   "h": 1280,
+   "palette": [
+    "#764432",
+    "#875940",
+    "#8D7B58",
+    "#A89986",
+    "#EBD39C"
+   ],
+   "description": "A cowboy walks by with a surfboard tucked under his arm, hat tipped low. The diamond-patterned shirt and bold red stripes set an easy rhythm against a calm olive wall. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/walking-to-the-waves.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/walking-to-the-waves-room.jpg",
+     "label": "In the interior"
+    },
+    {
+     "src": "images/new/walking-to-the-waves-full.jpg",
+     "label": "Full view"
+    }
+   ],
+   "alt": "Cowboy in a brown and cream diamond-patterned shirt walking with a grey surfboard past red and cream stripes",
+   "tags": [
+    "coastal cowboy",
+    "cowboy",
+    "cowboy hat",
+    "diamond pattern",
+    "figurative",
+    "hawaii",
+    "hawaiian cowboy",
+    "olive",
+    "paniolo",
+    "retro",
+    "stripes",
+    "surf art",
+    "surfboard",
+    "surfer",
+    "western"
+   ]
+  },
+  {
+   "title": "Hawaiian Beauty",
+   "src": "images/new/hawaiian-beauty.jpg",
+   "w": 1164,
+   "h": 1280,
+   "palette": [
+    "#533D30",
+    "#866F50",
+    "#897856",
+    "#AB7658",
+    "#CDB38E"
+   ],
+   "description": "A woman looks straight ahead, a pink hibiscus tucked into her long hair. The soft folds of a cream dress and a wide olive background leave the whole painting to her steady, quiet gaze. An original acrylic painting on canvas by Diana Shirinova.",
+   "listing": null,
+   "showOriginal": true,
+   "photos": [
+    {
+     "src": "images/new/hawaiian-beauty.jpg",
+     "label": "Original"
+    },
+    {
+     "src": "images/new/hawaiian-beauty-room.jpg",
+     "label": "In the interior"
+    },
+    {
+     "src": "images/new/hawaiian-beauty-full.jpg",
+     "label": "Full view"
+    }
+   ],
+   "alt": "Portrait of a woman with long brown hair, a pink hibiscus behind her ear and a cream dress on an olive background",
+   "tags": [
+    "cream dress",
+    "figurative",
+    "flower",
+    "hawaii",
+    "hibiscus",
+    "island woman",
+    "minimalist",
+    "olive",
+    "pink flower",
+    "portrait",
+    "quiet",
+    "tropical",
+    "wahine",
+    "woman"
+   ]
   }
  ]
 }

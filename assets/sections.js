@@ -1,9 +1,9 @@
 /* Original Artwork sections (same grouping as the Shopify store) */
 var ART_SECTIONS = [
   { id: 'cowboys-surfers', title: 'Cowboys & Surfers',
-    titles: ['Paniolo Serenade','Paniolo’s Big Catch','Unbridled','Ride the Tide','Chasing the Swell','The Coastal Rider','Wild Companion','Wavebound','Island Outlaw','After Hours'] },
+    titles: ["Walking to the Waves",'Paniolo Serenade','Paniolo’s Big Catch','Unbridled','Ride the Tide','Chasing the Swell','The Coastal Rider','Wild Companion','Wavebound','Island Outlaw','After Hours'] },
   { id: 'island-women', title: 'Island Women',
-    titles: ['Hibiscus Waltz','Hibiscus Light','Under Tropical Skies','Island Pause','Golden Skies','Island Grace','Golden Hour','Breathe','Moonlit Canopy','The Quiet Within','Beyond the Break','Blooming Quiet','Surfside Serenity','Coastal Daydream','Hibiscus Bloom','Soft Horizon','Golden Swell','Her Own Light','Whispering Palms','Island Bloom','Garden Hibiscus','Moon Over Palms','Pink Grove','Soft Bloom','Sunlit Break','Under the Stars','Golden Dance'] },
+    titles: ["Hawaiian Beauty","Once Upon a Garden",'Hibiscus Waltz','Hibiscus Light','Under Tropical Skies','Island Pause','Golden Skies','Island Grace','Golden Hour','Breathe','Moonlit Canopy','The Quiet Within','Beyond the Break','Blooming Quiet','Surfside Serenity','Coastal Daydream','Hibiscus Bloom','Soft Horizon','Golden Swell','Her Own Light','Whispering Palms','Island Bloom','Garden Hibiscus','Moon Over Palms','Pink Grove','Soft Bloom','Sunlit Break','Under the Stars','Golden Dance'] },
   { id: 'fish-birds-palms', title: 'Fish, Birds & Palms',
     titles: ['Blue Reef','Tropical Treasures','Aloha Road','36 Palms','Green Current','Two of a Kind','Island Stories','Island Symbols'] }
 ];
