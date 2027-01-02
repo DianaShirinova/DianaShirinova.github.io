@@ -2,9 +2,9 @@
    Each is a wide row: the painting beside a photo of it in a room, a quiet
    caption underneath and a button that opens the piece. */
 var NEW_WORKS = [
-  { title: "Once Upon a Garden", main: 'images/new/once-upon-a-garden.jpg', room: 'images/new/once-upon-a-garden-room.jpg', w: 1164, h: 1280 },
-  { title: "Walking to the Waves", main: 'images/new/walking-to-the-waves.jpg', room: 'images/new/walking-to-the-waves-room.jpg', w: 1164, h: 1280 },
-  { title: "Hawaiian Beauty", main: 'images/new/hawaiian-beauty.jpg', room: 'images/new/hawaiian-beauty-room.jpg', w: 1164, h: 1280 },
+  { title: "Once Upon a Garden", main: 'images/new/once-upon-a-garden.jpg', room: 'images/new/once-upon-a-garden-interior.jpg', w: 1164, h: 1280 },
+  { title: "Walking to the Waves", main: 'images/new/walking-to-the-waves.jpg', room: 'images/new/walking-to-the-waves-interior.jpg', w: 1164, h: 1280 },
+  { title: "Hawaiian Beauty", main: 'images/new/hawaiian-beauty.jpg', room: 'images/new/hawaiian-beauty-interior.jpg', w: 1164, h: 1280 },
   { title: 'Paniolo\u2019s Big Catch', handle: 'paniolos-big-catch-original', main: 'images/new/paniolos-big-catch.jpg', room: 'images/new/paniolos-big-catch-room.jpg', w: 1279, h: 1280 }
 ];
 
