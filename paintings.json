@@ -2117,7 +2117,7 @@
      "label": "Original"
     },
     {
-     "src": "images/new/once-upon-a-garden-interior.jpg",
+     "src": "images/new/once-upon-a-garden-interior-scale.jpg",
      "label": "In the interior"
     },
     {
@@ -2164,7 +2164,7 @@
      "label": "Original"
     },
     {
-     "src": "images/new/walking-to-the-waves-interior.jpg",
+     "src": "images/new/walking-to-the-waves-interior-scale.jpg",
      "label": "In the interior"
     },
     {
@@ -2193,7 +2193,7 @@
   },
   {
    "title": "Hawaiian Beauty",
-   "src": "images/new/hawaiian-beauty.jpg",
+   "src": "images/new/hawaiian-beauty-24x30.jpg",
    "w": 1164,
    "h": 1280,
    "palette": [
@@ -2208,11 +2208,11 @@
    "showOriginal": true,
    "photos": [
     {
-     "src": "images/new/hawaiian-beauty.jpg",
+     "src": "images/new/hawaiian-beauty-24x30.jpg",
      "label": "Original"
     },
     {
-     "src": "images/new/hawaiian-beauty-interior.jpg",
+     "src": "images/new/hawaiian-beauty-interior-scale.jpg",
      "label": "In the interior"
     },
     {
