@@ -864,6 +864,8 @@ function initPaintings(onReady){
   var PIGMENTS = ['#627D86','#BF8871','#E9DCC2','#AC4574','#8A6651','#B4A18E'];
   var lastX = null, lastY = null, live = 0, MAX = 36;
   zone.addEventListener('mousemove', function(e){
+    /* home page works: plain hand, no paint */
+    if (e.target.closest && e.target.closest('#rows .row-img')){ lastX = null; return; }
     if (lastX !== null){
       var dx = e.clientX - lastX, dy = e.clientY - lastY;
       if (dx*dx + dy*dy < 580) return;
