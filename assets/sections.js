@@ -16,7 +16,7 @@ function addArtworkData(){
     return { '@type': 'ListItem', position: i + 1, item: {
       '@type': 'VisualArtwork', name: p.title, image: new URL(p.src, location.href).href,
       description: p.alt || p.title, keywords: (p.tags || []).join(', '),
-      artform: 'Painting', artMedium: 'Acrylic', artworkSurface: 'Canvas',
+      artform: 'Painting', artMedium: 'Acrylic', artworkSurface: 'Canvas', size: p.size,
       creator: { '@type': 'Person', name: 'Diana Shirinova', url: 'https://dianashirinova.com/' } } };
   });
   var s = document.createElement('script'); s.type = 'application/ld+json';

@@ -560,7 +560,7 @@ function stepImg(dir){
   var n = PAINTINGS.length, idx = currentIdx;
   for (var k = 0; k < n; k++){
     idx = (idx + dir + n) % n;
-    if (!GALLERY_FILTER || GALLERY_FILTER(PAINTINGS[idx])) { currentIdx = idx; break; }
+    if (GALLERY_FILTER ? GALLERY_FILTER(PAINTINGS[idx]) : PAINTINGS[idx].showOriginal !== false) { currentIdx = idx; break; }
   }
   buildThumbs(currentIdx);
   showPhoto(currentIdx, 0);
