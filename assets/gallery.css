@@ -171,3 +171,8 @@ nav[aria-label="Primary"]{z-index:600 !important}
 .nav-logo,.nav-links a{white-space:nowrap}
 @media(max-width:1240px){.nav-links{gap:1.5rem}.nav-links a{font-size:.85rem;letter-spacing:.13em}}
 @media(max-width:960px){.nav-links{display:none}.nav-burger{display:flex}}
+
+/* Medium, size and hand-mixed palette under every painting */
+.work-details,#lightbox-details{display:block;margin:.35rem 0 0;font-family:var(--sans,inherit);font-size:.88rem;font-weight:400;letter-spacing:.03em;line-height:1.5;color:#6b6258}
+#lightbox-details{margin:0}
+.work .card-palette,.row-cap .card-palette{margin-top:.8rem}

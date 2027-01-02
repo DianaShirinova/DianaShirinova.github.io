@@ -104,9 +104,13 @@ function deriveCollections(){
 }
 
 
+/* "Acrylic on canvas · 30 × 40 in" (the size is left out until it is known) */
+function artDetails(p){ return [p.medium || 'Acrylic on canvas', p.size].filter(Boolean).join(' · '); }
+
 function makePalette(idx, cls){
   var strip = document.createElement('div');
   strip.className = 'palette-strip' + (cls ? ' ' + cls : '');
+  strip.setAttribute('role', 'img');
   strip.setAttribute('aria-label', 'Hand-mixed palette of ' + PAINTINGS[idx].title);
   (PALETTES[idx] || []).forEach(function(c){
     var d = document.createElement('span');
@@ -505,6 +509,8 @@ function showPhoto(idx, phIdx){
 function updateLightboxPanel(idx){
   var p = PAINTINGS[idx];
   lbTitle.textContent = p.title;
+  var lbDetails = document.getElementById('lightbox-details');
+  if (lbDetails) lbDetails.textContent = artDetails(p);
   lbDesc.textContent = p.description || '';
   var buyHandle = BUY_CONTEXT === 'original' ? (p.originalShopifyHandle || null)
                 : BUY_CONTEXT === 'print' ? (p.shopifyHandle || null)

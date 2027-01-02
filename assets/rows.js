@@ -35,6 +35,11 @@ function buildRows(){
     var l = document.createElement('div'); l.className = 'cap-l';
     var t = document.createElement('p'); t.className = 'cap-title'; t.textContent = w.title;
     l.appendChild(t);
+    if(pi >= 0){
+      var det = document.createElement('p'); det.className = 'work-details'; det.textContent = artDetails(PAINTINGS[pi]);
+      l.appendChild(det);
+      l.appendChild(makePalette(pi, 'card-palette'));
+    }
     var btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'btn-line'; btn.onclick = open; btn.textContent = 'View Artwork';
     cap.appendChild(l); cap.appendChild(btn);

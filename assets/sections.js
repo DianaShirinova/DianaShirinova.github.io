@@ -65,11 +65,14 @@ function buildOriginalSections(){
       }
       b.addEventListener('click', function(){ openLightbox(i); });
       var cap = document.createElement('figcaption'); cap.textContent = p.title;
+      var det = document.createElement('span'); det.className = 'work-details'; det.textContent = artDetails(p);
+      cap.appendChild(det);
       if(/An original acrylic painting on canvas/.test(p.description || '')){
         var d = document.createElement('span'); d.className = 'work-desc';
         d.textContent = p.description.replace(/\s*An original acrylic painting on canvas by Diana Shirinova\.?/, '');
         cap.appendChild(d);
       }
+      cap.appendChild(makePalette(i, 'card-palette'));
       fig.appendChild(b); fig.appendChild(cap); grid.appendChild(fig);
     });
     sec.appendChild(grid); host.appendChild(sec);
