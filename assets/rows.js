@@ -5,10 +5,7 @@ var NEW_WORKS = [
   { title: "Once Upon a Garden", main: 'images/new/once-upon-a-garden.jpg', room: 'images/new/once-upon-a-garden-room.jpg', w: 1164, h: 1280 },
   { title: "Walking to the Waves", main: 'images/new/walking-to-the-waves.jpg', room: 'images/new/walking-to-the-waves-room.jpg', w: 1164, h: 1280 },
   { title: "Hawaiian Beauty", main: 'images/new/hawaiian-beauty.jpg', room: 'images/new/hawaiian-beauty-room.jpg', w: 1164, h: 1280 },
-  { title: 'Hibiscus Waltz',      handle: 'hibiscus-waltz-original',      main: 'images/new/hibiscus-waltz.jpg',      room: 'images/new/hibiscus-waltz-room.jpg',      w: 1280, h: 1279 },
-  { title: 'Paniolo Serenade',    handle: 'paniolo-serenade-original',    main: 'images/new/paniolo-serenade.jpg',    room: 'images/new/paniolo-serenade-room.jpg',    w: 1280, h: 1279 },
-  { title: 'Paniolo\u2019s Big Catch', handle: 'paniolos-big-catch-original', main: 'images/new/paniolos-big-catch.jpg', room: 'images/new/paniolos-big-catch-room.jpg', w: 1279, h: 1280 },
-  { title: 'After Hours',         handle: 'after-hours-original',         main: 'images/new/after-hours.jpg',         room: 'images/new/after-hours-room.jpg',         w: 1082, h: 1279 }
+  { title: 'Paniolo\u2019s Big Catch', handle: 'paniolos-big-catch-original', main: 'images/new/paniolos-big-catch.jpg', room: 'images/new/paniolos-big-catch-room.jpg', w: 1279, h: 1280 }
 ];
 
 function buildRows(){
