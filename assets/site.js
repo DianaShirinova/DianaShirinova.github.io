@@ -856,12 +856,11 @@ function initPaintings(onReady){
   update();
 })();
 
-/* ── Brush trail: the cursor leaves fading daubs of Diana's pigments in the gallery ── */
+/* ── Brush trail: the cursor leaves fading daubs of Diana's pigments on every page ── */
 (function(){
   if (!window.matchMedia('(pointer: fine)').matches) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var zone = document.getElementById('gallery');
-  if (!zone) return;
+  var zone = document; /* whole site, every page */
   var PIGMENTS = ['#627D86','#BF8871','#E9DCC2','#AC4574','#8A6651','#B4A18E'];
   var lastX = null, lastY = null, live = 0, MAX = 36;
   zone.addEventListener('mousemove', function(e){

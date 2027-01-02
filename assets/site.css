@@ -109,7 +109,8 @@
   .lb-thumb.active{opacity:1;border-color:var(--gold)}
   /* ── Brush cursor + paint trail (desktop only) ── */
   @media(pointer:fine){
-    #gallery{cursor:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"><path d="M27 2l3 3-11 12-5-5z" fill="%238a5c2e"/><path d="M14 14l4 4-3 4-6 3-2-2 3-6z" fill="%233f2b33"/><path d="M9 21c-2 2-4 5-5 8 3-1 6-3 8-5 1-1 1-3-1-4-1-1-2 0-2 1z" fill="%23a83c60"/></svg>') 4 28, auto}
+    :root{--brush:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"><path d="M27 2l3 3-11 12-5-5z" fill="%238a5c2e"/><path d="M14 14l4 4-3 4-6 3-2-2 3-6z" fill="%233f2b33"/><path d="M9 21c-2 2-4 5-5 8 3-1 6-3 8-5 1-1 1-3-1-4-1-1-2 0-2 1z" fill="%23a83c60"/></svg>') 4 28, auto}
+    html,#gallery,.row .row-img,.work .work-img,#lightbox{cursor:var(--brush)}
   }
   .paint-dab{position:fixed;pointer-events:none;z-index:400;border-radius:62% 38% 55% 45%/48% 60% 40% 52%;animation:dabfade .9s ease-out forwards}
   @keyframes dabfade{0%{opacity:.8;transform:scale(1) rotate(0deg)}100%{opacity:0;transform:scale(.3) rotate(28deg)}}
